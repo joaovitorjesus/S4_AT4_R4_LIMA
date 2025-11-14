@@ -1,0 +1,83 @@
+/* Fundo suave */
+body {
+    font-family: Arial, sans-serif;
+    background: #e8eef7;
+    padding: 20px;
+}
+
+/* Container */
+.form-container {
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #3a4a68;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    margin-top: 15px;
+    display: block;
+    color: #333;
+}
+
+/* Campos */
+input, select, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #bfc7d9;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #f7f9fc;
+}
+
+/* Fieldset */
+fieldset {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #c5cce0;
+    border-radius: 8px;
+    background: #f9fbff;
+}
+
+legend {
+    font-weight: bold;
+    color: #3a4a68;
+}
+
+/* Botão */
+button {
+    background-color: #6b8df5;
+    color: white;
+    cursor: pointer;
+    font-size: 17px;
+    margin-top: 20px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #4a6fe0;
+}
+
+/* Mensagem de sucesso */
+.sucesso {
+    margin-top: 20px;
+    padding: 12px;
+    background: #c9f7d4;
+    color: #1b5e20;
+    border: 1px solid #88d39b;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+}
